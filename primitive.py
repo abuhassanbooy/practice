@@ -36,3 +36,24 @@ result = course.replace("Python", "Nodejs")  # method.    ozgartirmaydi .
 print(f"the result(4) is : {result}")  # method
 # original value is not changed.  ozgarish originalga ta'sir qilmaydi.
 print(course)
+
+
+print("==========boolean======================")
+# function: bool() , type(),  int(), str()
+y = input("Yning qiymatini kiriting: ")
+print("y:", y)
+
+result = y.isnumeric()  # son kiritildimi ?
+print(f"The input is numeric: {result}")  # method True
+
+
+# TRYTHY VS FOLSY :
+# TRUTH values: 1, 2, 3, "Hello", [1, 2, 3], (1, 2), {1, 2}, {"key": "value"}, True
+# FALSY values: 0, "", [], (), {}, None, False
+
+test_falsy = "" or False or 0 or [] or () or {}  # FALSY values
+# agar bular ichida bitta ham TRUTHY bo'lsa, natija TRUTHY bo'ladi. Aks holda FALSY bo'ladi.
+print("The falsy value:", bool(test_falsy))  # False
+
+test_truthy = "mit"
+print("The truthy value:", bool(test_truthy))  # True
