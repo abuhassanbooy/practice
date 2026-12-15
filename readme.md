@@ -20,3 +20,10 @@ Learning Git and Python Foundation .
  git push origin master
 
 ```
+
+## Python foundation:
+
+-Primitive variablelar 
+-functionlar 
+-objectlar 
+-classlar 
