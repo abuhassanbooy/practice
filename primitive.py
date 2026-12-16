@@ -12,7 +12,7 @@ print("count:", count, "count_type:", count_type)
 print(f"count: {count} and count_type: {count_type}")
 
 
-result1 = count.bit_count  # method
+result1 = count.bit_count()  # method
 result2 = count.numerator  # state
 print("result1:", result1, "result2:", result2)
 
