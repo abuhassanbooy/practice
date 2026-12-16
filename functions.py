@@ -53,3 +53,17 @@ print("result3:", result3)
 
 result4 = give_greet(name="Justin")  # default argument ishladi. age=18
 print("result4:", result4)
+
+
+print("==========scope======================")
+b = 100  # 4) oxiridan bu yerdan qidirradi. global scope
+# define :
+
+
+def calculate(a, b):  # 2)
+    c = a * b  # 1)
+    print(f"cning qiymati: {c}")
+
+
+# call :
+calculate(5, 50)  # 3)
