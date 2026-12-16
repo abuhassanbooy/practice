@@ -35,3 +35,21 @@ result1 = greet("Martin")
 print("result1:", result1)
 result2 = greeting("John")
 print("result2:", result2)
+
+
+print("==========keyword & default arguments======================")
+# define :
+
+
+def give_greet(name, age=18):  # default argument berdik .
+    print("give_greet ishga tushdi ")
+    return f"Salom , {name} siz {age} yoshdasiz"
+
+
+# call :
+# keywordlar : boshqa odam bizning kodimizni oqiganda tushunishi uchun ishlatiladi.
+result3 = give_greet(name="Justin", age=28)
+print("result3:", result3)
+
+result4 = give_greet(name="Justin")  # default argument ishladi. age=18
+print("result4:", result4)
