@@ -32,3 +32,24 @@ print("result6:", result6)
 # PARADIGM : object oriented programming (OOP) (objectga yo'naltirilgan dasturlash) & functional programming (FP) (funksiyaga yo'naltirilgan dasturlash)
 # OOP 4 ta asosiy conceptsga ega : encapsulation, abstraction, inheritance, polymorphism
 # inheritance : ota classdan vorislik olish.  polymorphism : bir xil nomdagi methodlar turli classlarda turlicha ishlaydi.  encapsulation : objectning state va methodlarini himoya qilish.  abstraction : murakkablikni yashirish.
+
+
+print("================ Error handling system ==================")
+car_dict = dict(name="Toyota ", year=2026, electric=True)
+try:
+    print("Bu yerdan otdi. ")
+
+    a = car_dict.speed
+    result = car_dict["origin"]
+    print("natija:", result)
+# except KeyError as err:
+   # print(f"NO origin state property, topilgan xato :{err} dir ")
+# except AttributeError as err:
+   # print("attribute yoq :", err)
+except Exception as err:
+    print("No origin propery found : ", err)
+
+else:
+    print("Executed successfully, elseni try xatosiz ishlasa berishimiz mumkin. ")
+finally:
+    print("xato bolsa ham  togri bolsa ham yozsak boladi finallyni ")
