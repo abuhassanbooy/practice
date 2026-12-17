@@ -2,7 +2,7 @@
 CLASS : 
 1) what is the class 
 2) ordinary vs static properties 
-3) special methods 
+3) special or magic  methods (maxsus methodlar )
 """
 print("======== what is classs =================")
 
@@ -52,3 +52,52 @@ print("new_message:", new_message)
 
 # static method
 Person.explain()
+
+
+print("=========== special or magic methods ================")
+
+# Python's most common spechial methods :
+# __init__ , __new__, __srt__, __call__, __getitem__, __eq__, __len__ ...
+
+
+class Car():
+    # state :
+    description = "Bu class mashinalar quradi . "
+
+    # contructor
+    def __new__(cls, *args):
+        print("#### __new___ #####")
+        return super().__new__(cls)
+
+    def __init__(self, name, year):
+        self.name = name
+        self.year = year
+
+    # method :
+    def start_engine(self):
+        print(f"{self.name} rusumli mashina motori ot oldi . !")
+
+    def stop_engine(self):
+
+        print(f"{self.name} rusumli mashina motori ochdi . !")
+
+    def __str__(self):
+        return f"The car name : {self.name} was produced in {self.year} year"
+
+    def __call__(self, *args, **kwds):
+        print("Bizning object functiondek call boldi. ")
+        return True
+
+
+my_car = Car("Bmw", 2025)
+
+my_car.start_engine()
+my_car.stop_engine()
+
+your_car = Car("Jiguli", 2026)
+print(your_car)
+# your_car.stop_engine()
+# your_car.start_engine()
+
+javob = your_car()  # call boldi
+print("javob=", javob)
